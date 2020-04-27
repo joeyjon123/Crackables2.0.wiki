@@ -55,3 +55,6 @@ Note: In the image, a pink cat appears along with the number 275.
 
 OnePlus Instagram Gate 2 Opening (4/23/2020)
 https://youtu.be/hljeBJiYloI?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
+
+OnePlus Instagram Gate 3 Opening Video (4/27/2020)
+https://youtu.be/L-7_uLUHKBM?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
