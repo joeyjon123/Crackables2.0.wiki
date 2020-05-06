@@ -36,13 +36,13 @@ https://youtu.be/5-HIGBFFaAk?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
 OnePlus Twitter Official Image Announcement of Crackables 2.0 (4/11/2020)
 ![](https://github.com/joeyjon123/Crackables2.0/blob/master/4_11_2020_Twitter.JPG)
 
-Preston Twitter Sponsored Video Ad of Crackables 2.0 (4/13/2020)
+Preston Twitter Sponsored Video Ad of Crackables 2.0 Video (4/13/2020)
 https://youtu.be/q0y1k9YpHOk?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
 
-OnePlus Twitter Time to Begin the Siege (4/14/2020)
+OnePlus Twitter Time to Begin the Siege Video (4/14/2020)
 https://youtu.be/xG18shWelTk?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
 
-OnePlus Twitter Help Crax Defeat the Gatekeeper (4/16/2020)
+OnePlus Twitter Help Crax Defeat the Gatekeeper Video (4/16/2020)
 https://youtu.be/apsgzxWykh8?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
 Note: In the video, a blue cat appears along with the flashing digits of 946.
 
@@ -53,8 +53,14 @@ OnePlus Twitter Gate 1 Opening Image (4/19/2020)
 ![](https://github.com/joeyjon123/Crackables2.0/blob/master/4_19_2020_Twitter.JPG)
 Note: In the image, a pink cat appears along with the number 275.
 
-OnePlus Instagram Gate 2 Opening (4/23/2020)
+OnePlus Instagram Gate 2 Opening Video (4/23/2020)
 https://youtu.be/hljeBJiYloI?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
 
 OnePlus Instagram Gate 3 Opening Video (4/27/2020)
 https://youtu.be/L-7_uLUHKBM?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
+
+OnePlus Twitter Gate 4 Announcement Video (5/5/2020)
+https://youtu.be/cPK9Y2Yb1-s?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
+
+OnePlus Instagram Gate 4 Opening Video (5/5/2020)
+https://youtu.be/mfORS3Ym5fg?list=PLhdmps2CxXukU6G4g4L1I-crY-SyIfmO8
